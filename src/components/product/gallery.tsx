@@ -52,6 +52,7 @@ export function Gallery({ images, productName }: GalleryProps) {
             className="object-cover cursor-zoom-in"
             onClick={() => setIsZoomed(true)}
             sizes="(max-width: 768px) 100vw, 50vw"
+            priority={currentIndex === 0}
           />
         </div>
 

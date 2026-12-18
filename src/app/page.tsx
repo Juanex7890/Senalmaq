@@ -8,6 +8,7 @@ import { Footer } from '@/components/layout/footer'
 import { SearchBarOverlay } from '@/components/catalog/search-bar-overlay'
 import { ProductCardClient } from '@/components/catalog/product-card-client'
 import { InfiniteSlider } from '@/components/ui/infinite-slider'
+import { LiteYouTubeEmbed } from '@/components/ui/lite-youtube-embed'
 import { HomeShortsSectionLazy } from '@/components/home/home-shorts-section-lazy'
 import { 
   MessageCircle, 
@@ -74,17 +75,14 @@ async function HomePageContent() {
               {siteMedia?.youtubeMainId && (
                 <div className="relative w-full z-0">
                   <div className="relative w-full rounded-2xl overflow-hidden shadow-lg border border-transparent hover:border-neutral-200 transition-shadow">
-                    <div className="relative w-full aspect-[16/9] md:aspect-[2/1]">
-                      <iframe
-                        className="absolute inset-0 h-full w-full"
-                        src={`https://www.youtube-nocookie.com/embed/${siteMedia.youtubeMainId}?controls=1&rel=0&playsinline=1`}
-                        title="Senalmaq - Maquinas de Coser"
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerPolicy="strict-origin-when-cross-origin"
-                        allowFullScreen
-                      />
-                    </div>
+                    <LiteYouTubeEmbed
+                      videoId={siteMedia.youtubeMainId}
+                      title="Senalmaq - Maquinas de Coser"
+                      aspectRatio="aspect-[16/9] md:aspect-[2/1]"
+                      thumbnailSizes="(max-width: 1024px) 100vw, 50vw"
+                      priority
+                      fetchPriority="high"
+                    />
                   </div>
                 </div>
               )}

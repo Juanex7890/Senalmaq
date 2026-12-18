@@ -105,8 +105,12 @@ export function Footer({ siteMedia, contactInfo }: FooterProps) {
             <div className="flex items-center space-x-2">
               <div className="w-8 h-8 rounded-full overflow-hidden">
                 <img
-                  src="/images/logosenalmaq.png"
+                  src="/images/logosenalmaq-small.webp"
                   alt="Senalmaq Logo"
+                  width={32}
+                  height={32}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
               </div>
