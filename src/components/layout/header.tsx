@@ -110,7 +110,7 @@ export function Header() {
               {/* Logo */}
               <Link href="/" className="flex items-center gap-2">
                 <Image
-                  src="/images/logosenalmaq.png"
+                  src="/images/logosenalmaq-small.webp"
                   alt="Senalmaq Logo"
                   width={40}
                   height={40}
